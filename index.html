@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Pribadi - Nazhar Padilah</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER DAN NAVIGASI -->
+    <header>
+        <h2>MyPortfolio</h2>
+
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#keahlian">Keahlian Saya</a>
+            <a href="#project">My Project</a>
+            <a href="#about">Tentang Saya</a>
+            <a href="#contact">Kontak Saya</a>
+        </nav>
+    </header>
+
+
+    <!-- 1. BERANDA -->
+    <section id="home" class="hero">
+
+        <img src="img/foto-saya.jpg"
+             alt="Foto Profil Saya"
+             class="foto-profil">
+
+        <h1>Halo, Saya <span>Nazhar Padilah</span></h1>
+
+        <p>
+            Selamat datang di website portfolio pribadi saya.
+            Saya seorang pelajar yang tertarik dengan dunia
+            teknologi dan pemrograman.
+        </p>
+
+        <a href="#about" class="btn">Kenali Saya</a>
+
+    </section>
+
+
+    <!-- 2. KEAHLIAN SAYA -->
+    <section id="keahlian">
+
+        <h2>Keahlian Saya</h2>
+
+        <p>
+            Berikut adalah beberapa keahlian yang sedang saya pelajari:
+        </p>
+
+        <div class="skill-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Membuat struktur halaman website.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Mendesain tampilan website agar menarik.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Membuat website menjadi interaktif.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Microsoft Office</h3>
+                <p>Mengolah dokumen dan presentasi.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 3. MY PROJECT -->
+    <section id="project">
+
+        <h2>My Projects</h2>
+
+        <p>
+            Berikut adalah beberapa proyek yang telah saya buat.
+        </p>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>Aplikasi Jurnal UKK</h3>
+
+                <p>
+                    Aplikasi untuk mencatat kegiatan harian siswa
+                    selama melaksanakan UKK atau praktik kerja.
+                </p>
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+
+                <a href="#" class="project-btn">Lihat Detail</a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Aplikasi Lapor Fasilitas Sekolah</h3>
+
+                <p>
+                    Aplikasi untuk membantu siswa melaporkan
+                    kerusakan fasilitas yang ada di sekolah.
+                </p>
+
+                <span>Kotlin</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+
+                <a href="#" class="project-btn">Lihat Detail</a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Website Portfolio Pribadi</h3>
+
+                <p>
+                    Website untuk memperkenalkan diri,
+                    menampilkan keahlian, dan hasil karya.
+                </p>
+
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+
+                <a href="#" class="project-btn">Lihat Detail</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. TENTANG SAYA -->
+    <section id="about">
+
+        <h2>Tentang Saya</h2>
+
+        <p>
+            Saya adalah seorang pelajar yang sedang belajar
+            dan mengembangkan kemampuan di bidang teknologi
+            dan pemrograman.
+        </p>
+
+        <p>
+            Saya memiliki ketertarikan dalam membuat website
+            menggunakan HTML, CSS, dan JavaScript.
+            Saya senang mempelajari hal baru, mencoba sesuatu
+            yang berbeda, dan mengembangkan kreativitas.
+        </p>
+
+        <p>
+            Tujuan saya adalah menjadi seorang programmer
+            yang kreatif, terampil, dan mampu membuat
+            website yang bermanfaat bagi banyak orang.
+        </p>
+
+    </section>
+
+
+    <!-- 5. KONTAK SAYA -->
+    <section id="contact">
+
+        <h2>Kontak Saya</h2>
+
+        <p>
+            Silakan hubungi saya melalui kontak berikut:
+        </p>
+
+        <div class="kontak-container">
+
+            <div class="kontak-card">
+                <h3>Email</h3>
+                <p>zare@gmail.com</p>
+            </div>
+
+            <div class="kontak-card">
+                <h3>WhatsApp</h3>
+                <p>08123456789</p>
+            </div>
+
+            <div class="kontak-card">
+                <h3>Instagram</h3>
+                <p>usernameryy2025</p>
+            </div>
+
+        </div>
+
+
+        <!-- FORM KIRIM PESAN -->
+        <div class="contact-form">
+
+            <h2>Kirim Pesan</h2>
+
+            <form action="https://formsubmit.co/zare@gmail.com"
+                  method="POST">
+
+                <input type="text"
+                       name="name"
+                       placeholder="Nama Lengkap"
+                       required>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Alamat Email"
+                       required>
+
+                <input type="text"
+                       name="subject"
+                       placeholder="Subjek"
+                       required>
+
+                <textarea name="message"
+                          placeholder="Tulis pesan Anda..."
+                          required></textarea>
+
+                <button type="submit">Kirim Pesan</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Nazhar Padilah. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
